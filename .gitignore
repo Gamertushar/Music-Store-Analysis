@@ -1,0 +1,15 @@
+# Database
+*.db
+*.sqlite
+*.sql.bak
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Environment
+.env
